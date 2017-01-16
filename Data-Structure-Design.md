@@ -1,5 +1,3 @@
-# Data Structure Design
-
 ## Project Collection
 
 ```javascript
