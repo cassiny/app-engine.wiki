@@ -1,5 +1,3 @@
-Design Document
-
 # Data Structure Design
 
 ## Project Collection
