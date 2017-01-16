@@ -1,5 +1,3 @@
-# API Design
-
 ## Security
 
 ```javascript
