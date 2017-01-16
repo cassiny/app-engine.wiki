@@ -1,7 +1,7 @@
 ## Security
 
 ```javascript
-router.use('/*/:username', (req, res, next) => {
+router.use('/project/:username', (req, res, next) => {
   if (!req.user || req.user.username !== req.params.username) {
     res.status(403).end();
   } else {
@@ -9,7 +9,7 @@ router.use('/*/:username', (req, res, next) => {
   }
 });
 
-router.use('/*/:username/:path', (req, res, next) => {
+router.use('/project/:username/:path', (req, res, next) => {
   const project = ProjectManager.getProjectByPath(req.params.username, req.params.path);
   if (project) {
     req.project = project;
