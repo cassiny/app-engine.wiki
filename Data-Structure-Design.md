@@ -27,7 +27,7 @@
 ## Build Collection
 
 ```javascript
-{
+{i
   _id: ObjectId,
   project: ref, index
   revision: String, index   		// 12
@@ -75,7 +75,10 @@
 {
   _id: ObjectId,
   name: String, index
-  service: Service,
+  service: {
+    name: String,
+    image: Ref to Image
+  },
   status: Number		// stopped=0,running=1,paused=2
   createTime: Date,
   lastStartTime: Date,
