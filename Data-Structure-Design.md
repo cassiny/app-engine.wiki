@@ -130,11 +130,17 @@
 ```
 
 
+## Building State
+* 0 - Building
+* 200 - Building successfully
+* 500 - Building failed
+* 501 - Cancelled
 
 ## Instance Running State
 * 0 - Stopped
 * 1 - Starting
-* 10 - Running
-* 11 - Stopping
+* 10 - Stopping
 * 20 - Pausing
 * 21 - Paused
+* 200 - Running
+* 500 - Stopped by error
