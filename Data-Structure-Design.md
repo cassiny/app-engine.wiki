@@ -74,6 +74,7 @@
 ```javascript
 {
   _id: ObjectId,
+  name: String, index
   service: Service,
   status: Number		// stopped=0,running=1,paused=2
   createTime: Date,
@@ -90,6 +91,7 @@
 ```javascript
 {
   _id: ObjectId,
+  name: String, index
   build: {
     revision: Number,
     image: Ref to Image
