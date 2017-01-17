@@ -39,7 +39,7 @@
     }
     branch: String					// 'master'
   }
-  status: Number, index				// building=0, successful=200, fail=500, cancelled=501
+  state: Number, index				// building=0, successful=200, fail=500, cancelled=501
   image: Ref to Image
   startTime: Date,
   endTime: Date,
@@ -79,7 +79,7 @@
     name: String,
     image: Ref to Image
   },
-  status: Number		// stopped=0,running=1,paused=2
+  state: Number,
   createTime: Date,
   lastStartTime: Date,
   lastModifyTime: Date,
@@ -101,7 +101,7 @@
   },
   host: String,
   port: Number,
-  status: Number,
+  state: Number,
   createTime: Date,
   lastStartTime: Date,
   lastModifyTime: Date,
@@ -128,3 +128,13 @@
   createTime: Date
 }
 ```
+
+
+
+## Instance Running State
+* 0 - Stopped
+* 1 - Starting
+* 10 - Running
+* 11 - Stopping
+* 20 - Pausing
+* 21 - Paused
