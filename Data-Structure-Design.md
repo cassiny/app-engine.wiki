@@ -27,7 +27,7 @@
 ## Build Collection
 
 ```javascript
-{i
+{
   _id: ObjectId,
   project: ref, index
   revision: String, index   		// 12
